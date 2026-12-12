@@ -137,6 +137,10 @@ For example, the Servo library is hosted at https://github.com/arduino-libraries
 
 http://downloads.arduino.cc/libraries/logs/github.com/arduino-libraries/Servo/
 
+> NOTE: The trailing slash is important. The following will return `File not found`:
+
+http://downloads.arduino.cc/libraries/logs/github.com/arduino-libraries/Servo
+
 <a id="i-did-something-wrong-how-can-i-change-or-unpublish-an-already-published-library"></a>
 
 ### How can I remove a release of my library from Library Manager?
