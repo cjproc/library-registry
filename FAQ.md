@@ -52,7 +52,7 @@ More information:
 
 ### How is the Library Manager index generated?
 
-[The Library Manager index](http://downloads.arduino.cc/libraries/library_index.json) contains metadata for the releases the indexer has accepted. This index is used by Library Manager to provide installation and updates of the libraries as well as to generate automated documentation pages for the [Arduino Library Reference](https://www.arduino.cc/reference/en/libraries/).
+[The Library Manager index](https://downloads.arduino.cc/libraries/library_index.json) contains metadata for the releases the indexer has accepted. This index is used by Library Manager to provide installation and updates of the libraries as well as to generate automated documentation pages for the [Arduino Library Reference](https://www.arduino.cc/reference/en/libraries/).
 
 Every hour, the automated Library Manager indexer system:
 
@@ -130,16 +130,16 @@ You can check [the indexer logs](#can-i-check-on-library-releases-being-added-to
 There is a dedicated web page for each library that shows the logs from the Library Manager indexer. The URL of the logs page is based on the library's repository URL:
 
 ```
-http://downloads.arduino.cc/libraries/logs/<host>/<repository slug>/
+https://downloads.arduino.cc/libraries/logs/<host>/<repository slug>/
 ```
 
 For example, the Servo library is hosted at https://github.com/arduino-libraries/Servo, so its logs are at:
 
-http://downloads.arduino.cc/libraries/logs/github.com/arduino-libraries/Servo/
+https://downloads.arduino.cc/libraries/logs/github.com/arduino-libraries/Servo/
 
 > NOTE: The trailing slash is important. The following will return `File not found`:
 
-http://downloads.arduino.cc/libraries/logs/github.com/arduino-libraries/Servo
+https://downloads.arduino.cc/libraries/logs/github.com/arduino-libraries/Servo
 
 <a id="i-did-something-wrong-how-can-i-change-or-unpublish-an-already-published-library"></a>
 
